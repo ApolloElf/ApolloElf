@@ -1,8 +1,9 @@
-## ApolloElf 
+## ApolloElf
 
-I am still learning a lot of things!
-A am also into multiply Toppics such as AI, esoteric Languages and Linux.
+I'm still learning and exploring a lot of different things!
 
-I've tried many Linux Distros on multiple Devices and like to tinker with it.
+I'm interested in multiple topics, especially AI, esoteric programming languages, and Linux.
 
-And i use Arch btw!
+I've tried many different Linux distros across multiple devices, and I really enjoy tinkering with them, experimenting, and figuring out how things work.
+
+And yes, **I use Arch btw!**
